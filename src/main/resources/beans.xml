@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="
+        http://www.springframework.org/schema/beans 
+        http://www.springframework.org/schema/beans/spring-beans.xsd">
+
+    <bean id="st" class="com.Student" autowire="byName">
+    <property name="studentId" value = "1"></property>
+    <property name="name" value= "Teja"></property>
+   
+    </bean>
+    
+    <bean id="address" class="com.Address">
+    <property name="addressId" value="520001"></property>
+    <property name="street" value = "Hi-Tech City"></property>
+    </bean>
+    <bean id="emp" class="com.Employee">
+    <property name="empId" value="1"></property> 
+    <property name="skills">
+     <set>
+        <value>Java</value>
+        <value>SQL</value>
+        <value>JDBC</value>
+        <value>Hibernate</value>
+        <value>Hibernate</value>
+      </set>
+    </property>
+    
+    <property name="hobbies">
+     <map>
+     <entry key="1" value="Cricket"></entry>
+     <entry key="2" value="Badminton"></entry>
+     <entry key="2" value="Tennis"></entry>
+     </map>
+    </property>
+    </bean>
+    
+</beans>
